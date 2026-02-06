@@ -22,8 +22,28 @@
 }
 .inputGroup {
   display: flex;
-  width: 80%;
+  width: 90%;
   flex-direction: column;
+}
+.inputField {
+  margin-bottom: 10px;
+  padding: 0px 10px;
+}
+.inputField label {
+  text-align: left;
+}
+.inputField input {
+  width: 95%;
+  height: 30px;
+  border: none;
+  outline: none;
+  padding: 0 5px;
+  transition: padding 0.3s ease;
+  border-radius: 10px;
+}
+.inputField input:focus {
+  padding-left: 5px;
+  padding-right: 5px;
 }
 .buttonGroup {
   width: 100%;

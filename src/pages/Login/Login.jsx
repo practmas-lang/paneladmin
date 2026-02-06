@@ -9,11 +9,15 @@ function Login() {
           <IoMdLock size={50} />
         </div>
         <div className={styles.inputGroup}>
-          <label>Username</label>
-          <input type="text" />
+          <div className={styles.inputField}>
+            <label>Username:</label>
+            <input type="text" />
+          </div>
 
-          <label>Password</label>
-          <input type="password" />
+          <div className={styles.inputField}>
+            <label>Password:</label>
+            <input type="password" />
+          </div>
         </div>
 
         <div className={styles.buttonGroup}>
