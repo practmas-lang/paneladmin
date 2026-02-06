@@ -1,5 +1,5 @@
 function Layout() {
-  return <div>Main dashboard</div>;
+  return <div>Main Layout </div>;
 }
 
 export default Layout;
