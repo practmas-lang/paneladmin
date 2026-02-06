@@ -1,0 +1,32 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* src/styles/global.css */
+
+:root {
+  /* Backgrounds */
+  --bg-main: #fffffe;
+  --bg-secondary: #f2f4f6;
+
+  /* Text */
+  --text-headline: #094067;
+  --text-paragraph: #5f6c7b;
+
+  /* Buttons */
+  --btn-primary: #3da9fc;
+  --btn-text: #fffffe;
+
+  /* Accent */
+  --accent: #ef4565;
+
+  /* Border / Stroke */
+  --border-color: #094067;
+}
+body {
+  font-family: system-ui, sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-paragraph);
+}
