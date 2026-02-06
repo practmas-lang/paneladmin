@@ -5,14 +5,15 @@
   align-items: center;
   justify-content: center;
   flex-direction: column;
+  background-color: var(--bg-main);
 }
 .formGroup {
   min-width: 300px;
   min-height: 300px;
-
-  background-color: var(--bg-main);
+  padding: 20px;
+  background-color: var(--bg-secondary);
   color: var(--text-paragraph);
-
+  border-radius: 10px;
   display: flex;
   align-items: center;
   justify-content: space-around;
@@ -36,4 +37,5 @@
   color: var(--btn-text);
   border: none;
   cursor: pointer;
+  border-radius: 10px;
 }
