@@ -1,9 +1,11 @@
-import Sidebar from "../../components/Sidebar/Sidebar";
+import SectionTitle from "../../components/SectionTitle/SectionTitle";
+import StateCard from "../../components/StateCard/StateCard";
 
 function Dashboard() {
   return (
     <div>
-      <h1>Dashboard</h1>
+      <SectionTitle />
+      <StateCard />
     </div>
   );
 }
