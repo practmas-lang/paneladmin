@@ -1,0 +1,65 @@
+.sidebar {
+  width: 240px;
+  padding: 20px;
+  transition: width 0.3s ease;
+  overflow: hidden;
+}
+
+.sidebarCollapsed {
+  width: 80px;
+}
+
+.iconHamb {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.iconHambN {
+  transform: rotate(90deg);
+}
+
+.link {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.navItem {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  color: var(--text-paragraph);
+  transition: all 0.3s ease;
+}
+
+.navItem:hover {
+  background-color: var(--bg-secondary);
+}
+
+.active {
+  background-color: var(--bg-secondary);
+  font-weight: 600;
+}
+
+.navItemCollapsed {
+  justify-content: center;
+  gap: 0;
+  padding: 10px;
+}
+
+.text {
+  white-space: nowrap;
+  transition:
+    opacity 0.2s ease,
+    width 0.2s ease;
+}
+
+.textCollapsed {
+  opacity: 0;
+  width: 0;
+  overflow: hidden;
+}

@@ -1,24 +1,36 @@
 import { useState } from "react";
 import styles from "./login.module.css";
 import { IoMdLock } from "react-icons/io";
-import { useDispatch } from "react-redux";
+import { useDispatch, useSelector } from "react-redux";
 import { setAuthState } from "../../redux/authSlice";
-import { redirect } from "react-router";
+import { Navigate, useNavigate } from "react-router";
 
 function Login() {
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
   const dispatch = useDispatch();
-
-  const handleSubmit = () => {
+  const navigate = useNavigate();
+  const isAuthenticated = useSelector(state => state.auth.isAuthenticated);
+  if (isAuthenticated) {
+    return <Navigate to="/dashboard" replace />;
+  }
+  const handleSubmit = e => {
+    e.preventDefault();
     dispatch(
       setAuthState({
         isAuthenticated: true,
-        user: { username, password },
+        user: username,
         isLoading: false
       })
     );
-    redirect("/dashboard");
+    localStorage.setItem(
+      "auth",
+      JSON.stringify({
+        isAuthenticated: true,
+        user: username
+      })
+    );
+    navigate("/dashboard");
   };
   return (
     <form className={styles.form} onSubmit={handleSubmit}>
@@ -47,7 +59,9 @@ function Login() {
         </div>
 
         <div className={styles.buttonGroup}>
-          <button className={styles.signInButton}>Sign in</button>
+          <button type="submit" className={styles.signInButton}>
+            Sign in
+          </button>
         </div>
       </div>
     </form>

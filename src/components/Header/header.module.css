@@ -1,0 +1,59 @@
+header {
+  display: flex;
+}
+nav {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+}
+p {
+  cursor: pointer;
+}
+.information {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.information span {
+  margin-right: 10px;
+}
+.personal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  gap: 8px;
+  padding: 5px;
+  position: relative;
+}
+.dropdown {
+  display: flex;
+  align-items: center;
+  position: absolute;
+  top: 50px;
+  right: 0;
+  background-color: var(--bg-secondary);
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  opacity: 1;
+  visibility: visible;
+  transition: all 0.2s ease;
+  gap: 3px;
+}
+
+.personal:hover {
+  background-color: var(--bg-secondary);
+  border-radius: 10px;
+}
+
+button {
+  cursor: pointer;
+  padding: 5px;
+  border: none;
+  border-radius: 5px;
+  background-color: transparent;
+  font-weight: bold;
+}
