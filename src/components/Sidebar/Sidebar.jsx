@@ -1,7 +1,7 @@
 import { FiAlignJustify } from "react-icons/fi";
 import { NavLink } from "react-router";
 import { MdDashboard } from "react-icons/md";
-import { PiUserSoundLight } from "react-icons/pi";
+import { RiListOrdered2 } from "react-icons/ri";
 import { FaProductHunt } from "react-icons/fa6";
 
 import styles from "./sidebar.module.css";
@@ -44,15 +44,15 @@ function Sidebar() {
             `${styles.navItem} ${isActive ? styles.active : ""} ${isCollapsed
               ? styles.navItemCollapsed
               : ""}`}
-          to="/users"
+          to="/orders"
         >
-          <PiUserSoundLight size={22} />
+          <RiListOrdered2 size={22} />
           <span
             className={`${styles.text} ${isCollapsed
               ? styles.textCollapsed
               : ""}`}
           >
-            Users
+            Order
           </span>
         </NavLink>
 

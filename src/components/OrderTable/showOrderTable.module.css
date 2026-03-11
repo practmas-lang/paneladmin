@@ -1,0 +1,40 @@
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+th {
+  text-align: left;
+  padding: 12px;
+  border-bottom: 2px solid #ddd;
+}
+td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+tr:hover {
+  background: #f8f9fb;
+}
+.pending {
+  background: #fff3cd;
+  color: #856404;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+.completed {
+  background: #d4edda;
+  color: #155724;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+.deleteBtn {
+  background: #ff4d4f;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.deleteBtn:hover {
+  background: #d9363e;
+}

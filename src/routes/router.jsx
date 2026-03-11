@@ -4,8 +4,8 @@ import Login from "../pages/Login/Login";
 import Dashboard from "../pages/dashboard/Dashboard";
 import NotFound from "../pages/NotFound/NotFound";
 import ProtectedRoute from "../components/ProtectedRoute";
-import Users from "../pages/Users/Users";
 import Products from "../pages/Products/Products";
+import Orders from "../pages/Order/Orders";
 
 const isAuth = localStorage.getItem("auth");
 const router = createBrowserRouter([
@@ -23,7 +23,7 @@ const router = createBrowserRouter([
         element: <ProtectedRoute />,
         children: [
           { path: "dashboard", element: <Dashboard /> },
-          { path: "users", element: <Users /> },
+          { path: "orders", element: <Orders /> },
           { path: "products", element: <Products /> }
         ]
       }

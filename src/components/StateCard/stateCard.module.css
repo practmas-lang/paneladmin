@@ -1,26 +1,23 @@
-.card {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  padding: 10px;
-  gap: 5px;
-}
 .cardItem {
   display: flex;
-  position: relative;
-  justify-content: space-around;
   align-items: center;
-  width: 280px;
-  height: 90px;
+  justify-content: space-between;
+  cursor: pointer;
+  padding: 20px;
+  height: 100px;
+
   background-color: var(--bg-main);
   border-radius: 20px;
   border: 1px solid var(--bg-secondary);
+
+  position: relative;
   overflow: hidden;
 }
 
 .cardItem::after {
   content: "";
   position: absolute;
-  width: 135px;
+  width: 140px;
   height: 120px;
   background-color: #dfe1ef;
   border-radius: 50%;
@@ -28,16 +25,19 @@
   top: -20px;
   z-index: 0;
 }
+
 .cardItem > * {
   position: relative;
   z-index: 1;
 }
+
 .parag {
   font-weight: 400;
 }
+
 .num {
   font-size: 22px;
-  font-weight: 400;
-  text-align: right;
+  font-weight: 500;
   color: #000;
+  text-align: right;
 }

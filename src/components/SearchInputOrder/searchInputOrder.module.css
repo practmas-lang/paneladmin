@@ -1,0 +1,19 @@
+.searchHeader {
+  padding: 20px;
+  width: 90%;
+  height: 75px;
+  background-color: var(--bg-main);
+  display: flex;
+  justify-content: space-between;
+}
+.searchHeader input {
+  width: 15%;
+  height: 30px;
+  border: none;
+  outline: none;
+  padding: 10px;
+  background-color: var(--bg-secondary);
+  border-bottom: 1px solid #777c81;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}

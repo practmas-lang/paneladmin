@@ -1,0 +1,14 @@
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 20px;
+}
+.chart {
+  background-color: var(--bg-main);
+  margin-top: 15px;
+}
+.chart h3 {
+  padding: 10px;
+  text-align: center;
+}

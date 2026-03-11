@@ -1,0 +1,32 @@
+{
+  "orders": [
+    {
+      "id": "1",
+      "customer": "John Smith",
+      "email": "john@example.com",
+      "product": "iPhone 15",
+      "amount": 1200,
+      "status": "pending",
+      "date": "2025-08-12"
+    },
+    {
+      "id": "2",
+      "customer": "Emma Brown",
+      "email": "emma@example.com",
+      "product": "Samsung S24",
+      "amount": 900,
+      "status": "completed",
+      "date": "2025-08-14"
+    },
+    {
+      "id": "4",
+      "customer": "Sophia Taylor",
+      "email": "sophia@example.com",
+      "product": "AirPods Pro",
+      "amount": 250,
+      "status": "completed",
+      "date": "2025-08-16"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
