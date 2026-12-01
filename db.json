@@ -1,15 +1,6 @@
 {
   "orders": [
     {
-      "id": "1",
-      "customer": "John Smith",
-      "email": "john@example.com",
-      "product": "iPhone 15",
-      "amount": 1200,
-      "status": "pending",
-      "date": "2025-08-12"
-    },
-    {
       "id": "2",
       "customer": "Emma Brown",
       "email": "emma@example.com",
@@ -19,12 +10,12 @@
       "date": "2025-08-14"
     },
     {
-      "id": "4",
-      "customer": "Sophia Taylor",
-      "email": "sophia@example.com",
+      "id": "3",
+      "customer": "ali",
+      "email": "ali@example.com",
       "product": "AirPods Pro",
-      "amount": 250,
-      "status": "completed",
+      "amount": 140,
+      "status": "pending",
       "date": "2025-08-16"
     }
   ],

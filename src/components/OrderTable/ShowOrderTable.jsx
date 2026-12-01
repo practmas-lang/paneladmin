@@ -1,6 +1,22 @@
+import { useState } from "react";
 import styles from "./showOrderTable.module.css";
 function ShowOrderTable({ orders, deleteOrder }) {
+  const [selectedOrder, setSelectedOrder] = useState(null);
+  const [isDeleting, setIsDeleting] = useState(false);
+
+  const handleDelete = async () => {
+    try {
+      setIsDeleting(true);
+      await deleteOrder(selectedOrder.id).unwrap();
+      setSelectedOrder(null);
+    } catch (error) {
+      console.log("Failed to delet order", error);
+    } finally {
+      setIsDeleting(false);
+    }
+  };
   return (
+     <>
     <table>
       <thead>
         <tr>
@@ -38,7 +54,7 @@ function ShowOrderTable({ orders, deleteOrder }) {
             </td>
             <td>
               <button
-                onClick={() => deleteOrder(order.id)}
+                onClick={() => setSelectedOrder(order)}
                 className={styles.deleteBtn}
               >
                 Delete
@@ -48,6 +64,24 @@ function ShowOrderTable({ orders, deleteOrder }) {
         )}
       </tbody>
     </table>
+    {selectedOrder &&(
+      <div className={styles.modalOverlay}>
+        <div className={styles.modal}>
+          <h3>Delete Order</h3>
+          <p>Are You sure you want to delet the order of <strong>{selectedOrder.customer}</strong></p>
+          <div className={styles.modalActions}>
+            <button
+            onClick={()=>setSelectedOrder(null)}
+            disabled={isDeleting}
+            className={styles.cancelBtn}>
+              Cancel
+            </button>
+            <button onClick={handleDelete} disabled={isDeleting} className={styles.confirmBtn}>{isDeleting?'Deleting...':'Confirm Delete'}</button>
+          </div>
+        </div>
+      </div>
+    )}
+    </>
   );
 }
 

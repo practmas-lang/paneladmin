@@ -5,15 +5,18 @@ export const ordersApi = createApi({
   baseQuery: fetchBaseQuery({
     baseUrl: "http://localhost:3001"
   }),
+  tagTypes: ["Orders"],
   endpoints: (builder) => ({
     getOrders: builder.query({
-      query: () => "/orders"
+      query: () => "/orders",
+      providesTags: ["Orders"]
     }),
     deleteOrder: builder.mutation({
       query: (id) => ({
         url: `/orders/${id}`,
         method: "DELETE"
-      })
+      }),
+      invalidatesTags: ["Orders"]
     })
   })
 });
