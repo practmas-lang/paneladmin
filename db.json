@@ -46,5 +46,21 @@
       "date": "2025-08-16"
     }
   ],
+  "products": [
+    {
+      "id": "1",
+      "title": "iPhone 15",
+      "category": "Electronics",
+      "price": 900,
+      "stock": 12
+    },
+    {
+      "id": "2",
+      "title": "iPhone 18",
+      "category": "Electronics",
+      "price": 1200,
+      "stock": 1
+    }
+  ],
   "$schema": "./node_modules/json-server/schema.json"
 }
