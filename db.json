@@ -10,7 +10,34 @@
       "date": "2025-08-14"
     },
     {
+      "id": "2",
+      "customer": "ali",
+      "email": "ali@example.com",
+      "product": "AirPods Pro",
+      "amount": 140,
+      "status": "completed",
+      "date": "2025-08-16"
+    },
+    {
       "id": "3",
+      "customer": "ali",
+      "email": "ali@example.com",
+      "product": "AirPods Pro",
+      "amount": 140,
+      "status": "completed",
+      "date": "2025-08-16"
+    },
+    {
+      "id": "4",
+      "customer": "ali",
+      "email": "ali@example.com",
+      "product": "AirPods Pro",
+      "amount": 140,
+      "status": "pending",
+      "date": "2025-08-16"
+    },
+    {
+      "id": "6",
       "customer": "ali",
       "email": "ali@example.com",
       "product": "AirPods Pro",

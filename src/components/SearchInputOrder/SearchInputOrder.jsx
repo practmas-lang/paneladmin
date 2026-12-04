@@ -1,17 +1,15 @@
-import { useState } from "react";
 import styles from "./searchInputOrder.module.css";
-function SearchInputOrder() {
-  const [searchTerms, setSearchTerms] = useState("");
+function SearchInputOrder({ searchTerm, setSearchTerm }) {
   const handleInput = e => {
-    setSearchTerms(e.target.value);
+    setSearchTerm(e.target.value);
   };
   return (
     <div className={styles.searchHeader}>
       <input
         type="text"
         placeholder="Search"
-        value={searchTerms}
-        onChange={e => handleInput(e)}
+        value={searchTerm}
+        onChange={handleInput}
       />
       <p>ORDERED</p>
     </div>
